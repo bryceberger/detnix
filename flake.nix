@@ -276,7 +276,7 @@
           # The `2` suffix is here because otherwise it interferes with `nixVersions.latest`, which is used in daemon compat tests.
           nixDependencies2 = packageSets.nixDependencies;
 
-          nix = final.nixComponents2.nix-cli;
+          nix = final.nixComponents2.nix-everything;
         };
 
     in
