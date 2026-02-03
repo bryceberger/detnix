@@ -6,6 +6,7 @@ let
     pkg:
     (pkg.overrideAttrs (o: {
       disallowedReferences = [ ];
+      __structuredAttrs = true;
     })).inputDerivation;
 
 in
